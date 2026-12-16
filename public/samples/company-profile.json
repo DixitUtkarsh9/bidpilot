@@ -1,0 +1,143 @@
+{
+  "name": "Sample Infra Solutions Pvt Ltd",
+  "note": "Sample profile for demonstration. Replace with your own figures.",
+  "turnover": [
+    {
+      "fy": "2023-24",
+      "amount": 384000000
+    },
+    {
+      "fy": "2024-25",
+      "amount": 462000000
+    },
+    {
+      "fy": "2025-26",
+      "amount": 529000000
+    }
+  ],
+  "netWorth": 146000000,
+  "msme": false,
+  "startup": false,
+  "localContentPct": 62,
+  "certifications": [
+    "ISO 9001:2015",
+    "ISO 14001:2015",
+    "ISO 45001:2018",
+    "Electrical contractor licence (Haryana)"
+  ],
+  "oemAuthorizations": [
+    "EV charger OEM authorisation",
+    "Online UPS OEM authorisation"
+  ],
+  "states": [
+    "Haryana",
+    "Delhi",
+    "Punjab",
+    "Uttar Pradesh",
+    "Rajasthan"
+  ],
+  "capabilities": [
+    "telecom tower",
+    "ground based mast",
+    "BTS installation",
+    "FTTH",
+    "optical fibre",
+    "rooftop solar",
+    "solar EPC",
+    "online UPS",
+    "EV charger",
+    "CCTV surveillance",
+    "servo stabiliser"
+  ],
+  "maxPaymentDays": 60,
+  "maxPbgPct": 5,
+  "targetMarginPct": 12,
+  "experience": [
+    {
+      "title": "Supply and erection of 85 ground based masts for a telecom operator",
+      "client": "Telecom operator",
+      "value": 162000000,
+      "year": 2024,
+      "tags": [
+        "telecom tower",
+        "ground based mast"
+      ]
+    },
+    {
+      "title": "Rooftop telecom poles and BTS installation at 400 sites",
+      "client": "Tower company",
+      "value": 89000000,
+      "year": 2023,
+      "tags": [
+        "telecom tower",
+        "BTS installation"
+      ]
+    },
+    {
+      "title": "FTTH last-mile rollout for 12,000 homes",
+      "client": "ISP",
+      "value": 114000000,
+      "year": 2025,
+      "tags": [
+        "FTTH",
+        "optical fibre"
+      ]
+    },
+    {
+      "title": "Turnkey 1.2 MWp rooftop solar for an industrial client",
+      "client": "Private manufacturer",
+      "value": 61000000,
+      "year": 2025,
+      "tags": [
+        "rooftop solar",
+        "solar EPC"
+      ]
+    },
+    {
+      "title": "Ground-mounted 1.5 MWp solar power plant EPC",
+      "client": "Independent power producer",
+      "value": 95000000,
+      "year": 2024,
+      "tags": [
+        "solar EPC"
+      ]
+    },
+    {
+      "title": "Supply and installation of 40 EV chargers (30-60 kW)",
+      "client": "Charge point operator",
+      "value": 42000000,
+      "year": 2025,
+      "tags": [
+        "EV charger"
+      ]
+    },
+    {
+      "title": "EV charging hub with 18 DC fast chargers for a fleet operator",
+      "client": "Fleet operator",
+      "value": 40000000,
+      "year": 2026,
+      "tags": [
+        "EV charger"
+      ]
+    },
+    {
+      "title": "200 kVA online UPS systems for data centres",
+      "client": "Data centre operator",
+      "value": 51000000,
+      "year": 2024,
+      "tags": [
+        "online UPS",
+        "power electronics"
+      ]
+    },
+    {
+      "title": "City surveillance with 600 CCTV cameras",
+      "client": "Municipal body",
+      "value": 73000000,
+      "year": 2023,
+      "tags": [
+        "CCTV surveillance"
+      ]
+    }
+  ]
+}

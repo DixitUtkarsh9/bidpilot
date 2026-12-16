@@ -1,0 +1,1905 @@
+{
+  "settings": {
+    "analysisDate": "2026-12-16",
+    "costRatio": 0.84,
+    "minDaysToPrepare": 7,
+    "weights": {
+      "eligibility": 30,
+      "fit": 20,
+      "commercial": 15,
+      "risk": 15,
+      "win": 20
+    },
+    "value": {
+      "tendersPerMonth": 25,
+      "hoursManual": 6,
+      "hoursWithTool": 1,
+      "costPerHour": 1200,
+      "extraBidsPerYear": 12,
+      "avgWinValue": 60000000,
+      "marginPct": 10
+    }
+  },
+  "model": {
+    "trainedOn": 72,
+    "winRate": 0.375,
+    "accuracy": 0.7361111111111112,
+    "baseline": 0.625,
+    "drivers": [
+      {
+        "feature": "Client: Government",
+        "effect": -1.407933829329716,
+        "text": "A Government client instead of a PSU lowers the odds of winning by 76%."
+      },
+      {
+        "feature": "Client: Telecom operator",
+        "effect": -0.27902527113150843,
+        "text": "A Telecom operator client instead of a PSU lowers the odds of winning by 24%."
+      },
+      {
+        "feature": "Size vs turnover",
+        "effect": -0.2596258218302592,
+        "text": "A tender twice as large (relative to turnover) lowers the odds of winning by 23%."
+      },
+      {
+        "feature": "Client: Private",
+        "effect": 0.1520551060850392,
+        "text": "A Private client instead of a PSU raises the odds of winning by 16%."
+      },
+      {
+        "feature": "Our price vs estimate",
+        "effect": -0.1331584810575806,
+        "text": "Quoting 1% higher lowers the odds of winning by 12%."
+      },
+      {
+        "feature": "Competitors",
+        "effect": -0.11080217121440278,
+        "text": "Each extra competitor lowers the odds of winning by 10%."
+      },
+      {
+        "feature": "Capability fit",
+        "effect": 0.005490357361328498,
+        "text": "A 10-point closer capability match raises the odds of winning by 1%."
+      }
+    ]
+  },
+  "ranked": [
+    {
+      "id": "MCG-X/EV/2026/22",
+      "title": "30 AC/DC public EV chargers on PPP basis",
+      "authority": "Municipal Corporation",
+      "category": "EV chargers",
+      "state": "Haryana",
+      "value": 38000000,
+      "dueDate": "2026-12-28",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 100,
+      "winProb": 0.49725072616668015,
+      "daysLeft": 12,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "12 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 50% at the best price point",
+          "effect": 30
+        }
+      ]
+    },
+    {
+      "id": "BDNL/NC/IBS/2026-27/021",
+      "title": "In-building solutions for 30 hospital sites",
+      "authority": "Bharat Digital Networks Ltd",
+      "category": "Telecom towers",
+      "state": "Punjab",
+      "value": 64000000,
+      "dueDate": "2027-01-12",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 98,
+      "winProb": 0.4651378086626991,
+      "daysLeft": 27,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Punjab",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "27 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 47% at the best price point",
+          "effect": 28
+        }
+      ]
+    },
+    {
+      "id": "RJDC/UPS/2026/71",
+      "title": "Supply of 40 kVA online UPS for 60 district data centres",
+      "authority": "Rajasthan Data Corp",
+      "category": "Online UPS",
+      "state": "Rajasthan",
+      "value": 33000000,
+      "dueDate": "2026-12-30",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 96,
+      "winProb": 0.438845568547045,
+      "daysLeft": 14,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Rajasthan",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "14 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 44% at the best price point",
+          "effect": 26
+        }
+      ]
+    },
+    {
+      "id": "BDNL/NC/GBM/2026-27/014",
+      "title": "Supply, erection and commissioning of 120 ground based masts (30 m)",
+      "authority": "Bharat Digital Networks Ltd",
+      "category": "Telecom towers",
+      "state": "Haryana",
+      "value": 185000000,
+      "dueDate": "2027-01-08",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 95,
+      "winProb": 0.41641108820799977,
+      "daysLeft": 23,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "23 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 42% at the best price point",
+          "effect": 25
+        }
+      ]
+    },
+    {
+      "id": "IOCL-X/SOL/26/41",
+      "title": "Rooftop solar 2 MWp at 120 retail outlets",
+      "authority": "Oil marketing PSU",
+      "category": "Rooftop solar",
+      "state": "Uttar Pradesh",
+      "value": 96000000,
+      "dueDate": "2027-01-27",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 92,
+      "winProb": 0.37456983257929405,
+      "daysLeft": 42,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Uttar Pradesh",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "42 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 37% at the best price point",
+          "effect": 22
+        }
+      ]
+    },
+    {
+      "id": "DMRC-X/CCTV/26/60",
+      "title": "CCTV upgrade at 45 metro stations",
+      "authority": "Metro Rail Corp",
+      "category": "CCTV",
+      "state": "Delhi",
+      "value": 88000000,
+      "dueDate": "2027-01-07",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 91,
+      "winProb": 0.35643467834076614,
+      "daysLeft": 22,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Delhi",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "22 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 36% at the best price point",
+          "effect": 21
+        }
+      ]
+    },
+    {
+      "id": "PTL/FTTH/26/112",
+      "title": "FTTH network rollout for 25,000 homes, Ludhiana cluster",
+      "authority": "Punjab Telelink Ltd",
+      "category": "FTTH / OFC",
+      "state": "Punjab",
+      "value": 138000000,
+      "dueDate": "2027-01-15",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 90,
+      "winProb": 0.3932728076415957,
+      "daysLeft": 30,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 31
+        },
+        {
+          "label": "Operates in Punjab",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "30 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 39% at the best price point",
+          "effect": 24
+        }
+      ]
+    },
+    {
+      "id": "UPHL/CCTV/26/09",
+      "title": "City surveillance with 1,200 CCTV cameras and command centre",
+      "authority": "UP Highways Ltd",
+      "category": "CCTV",
+      "state": "Uttar Pradesh",
+      "value": 228000000,
+      "dueDate": "2027-01-28",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 88,
+      "winProb": 0.30697509353352365,
+      "daysLeft": 43,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Uttar Pradesh",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "43 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 31% at the best price point",
+          "effect": 18
+        }
+      ]
+    },
+    {
+      "id": "PTL/OFC/26/131",
+      "title": "Underground OFC laying 380 km",
+      "authority": "Punjab Telelink Ltd",
+      "category": "FTTH / OFC",
+      "state": "Punjab",
+      "value": 205000000,
+      "dueDate": "2027-02-02",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 88,
+      "winProb": 0.3585160940179518,
+      "daysLeft": 48,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 31
+        },
+        {
+          "label": "Operates in Punjab",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "48 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 36% at the best price point",
+          "effect": 22
+        }
+      ]
+    },
+    {
+      "id": "GAIL-X/UPS/26/5",
+      "title": "UPS and battery bank for compressor stations",
+      "authority": "Gas pipeline PSU",
+      "category": "Online UPS",
+      "state": "Gujarat",
+      "value": 47000000,
+      "dueDate": "2027-01-14",
+      "portal": "Sample portal export",
+      "priority": "Pursue",
+      "fitScore": 87,
+      "winProb": 0.4065349787412424,
+      "daysLeft": 29,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "No presence in Gujarat",
+          "effect": 3
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "29 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 41% at the best price point",
+          "effect": 24
+        }
+      ]
+    },
+    {
+      "id": "DMC/SOL/RT/2026/45",
+      "title": "Rooftop solar 850 kWp on 40 municipal schools",
+      "authority": "Delhi Metro Civic Body",
+      "category": "Rooftop solar",
+      "state": "Delhi",
+      "value": 41000000,
+      "dueDate": "2027-01-04",
+      "portal": "Sample portal export",
+      "priority": "Review",
+      "fitScore": 83,
+      "winProb": 0.21942307223245655,
+      "daysLeft": 19,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Delhi",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "19 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 22% at the best price point",
+          "effect": 13
+        }
+      ]
+    },
+    {
+      "id": "HRSRTC/EV/2026/14",
+      "title": "EV charging depots for 150 e-buses",
+      "authority": "Haryana Roadways Transport Corp",
+      "category": "EV chargers",
+      "state": "Haryana",
+      "value": 318000000,
+      "dueDate": "2027-01-25",
+      "portal": "Sample portal export",
+      "priority": "Review",
+      "fitScore": 83,
+      "winProb": 0.3837071608773938,
+      "daysLeft": 40,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Large relative to turnover (eligibility risk)",
+          "effect": 5
+        },
+        {
+          "label": "40 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 38% at the best price point",
+          "effect": 23
+        }
+      ]
+    },
+    {
+      "id": "TWR/OP/2026/903",
+      "title": "Ground based masts for 200 new sites (operator RFQ)",
+      "authority": "Private tower company",
+      "category": "Telecom towers",
+      "state": "Uttar Pradesh",
+      "value": 296000000,
+      "dueDate": "2027-01-06",
+      "portal": "Sample portal export",
+      "priority": "Review",
+      "fitScore": 81,
+      "winProb": 0.3559797375417419,
+      "daysLeft": 21,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Uttar Pradesh",
+          "effect": 10
+        },
+        {
+          "label": "Large relative to turnover (eligibility risk)",
+          "effect": 5
+        },
+        {
+          "label": "21 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 36% at the best price point",
+          "effect": 21
+        }
+      ]
+    },
+    {
+      "id": "ACUB/EV/2026/88",
+      "title": "60 DC fast EV chargers with 5-year O&M at public parking",
+      "authority": "Aravali City Utilities Board",
+      "category": "EV chargers",
+      "state": "Haryana",
+      "value": 96000000,
+      "dueDate": "2026-12-22",
+      "portal": "Sample portal export",
+      "priority": "Review",
+      "fitScore": 78,
+      "winProb": 0.24968978800903655,
+      "daysLeft": 6,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "6 days to bid",
+          "effect": 3
+        },
+        {
+          "label": "Win chance 25% at the best price point",
+          "effect": 15
+        }
+      ]
+    },
+    {
+      "id": "NFR-X/TEL/26/8",
+      "title": "Railway telecom towers in North East",
+      "authority": "Railway zone",
+      "category": "Telecom towers",
+      "state": "Assam",
+      "value": 142000000,
+      "dueDate": "2027-01-19",
+      "portal": "Sample portal export",
+      "priority": "Review",
+      "fitScore": 77,
+      "winProb": 0.23499450824337176,
+      "daysLeft": 34,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 35
+        },
+        {
+          "label": "No presence in Assam",
+          "effect": 3
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "34 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 23% at the best price point",
+          "effect": 14
+        }
+      ]
+    },
+    {
+      "id": "NGECL/RE/BESS/2026/031",
+      "title": "2 MWp solar PV plant with 4 MWh BESS at 66 kV substations",
+      "authority": "Northern Green Energy Corporation Ltd",
+      "category": "Solar + BESS",
+      "state": "Haryana",
+      "value": 420000000,
+      "dueDate": "2027-01-20",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 64,
+      "winProb": 0.35820990797739033,
+      "daysLeft": 35,
+      "reasons": [
+        {
+          "label": "Partial capability match",
+          "effect": 18
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Large relative to turnover (eligibility risk)",
+          "effect": 5
+        },
+        {
+          "label": "35 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 36% at the best price point",
+          "effect": 21
+        }
+      ]
+    },
+    {
+      "id": "DJB-X/PUMP/2026/31",
+      "title": "Solar water pumps 7.5 HP, 400 nos",
+      "authority": "State Agriculture Department",
+      "category": "Solar pumps",
+      "state": "Rajasthan",
+      "value": 112000000,
+      "dueDate": "2027-01-22",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 60,
+      "winProb": 0.12100579596053203,
+      "daysLeft": 37,
+      "reasons": [
+        {
+          "label": "Partial capability match",
+          "effect": 18
+        },
+        {
+          "label": "Operates in Rajasthan",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "37 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 12% at the best price point",
+          "effect": 7
+        }
+      ]
+    },
+    {
+      "id": "HPGCL-X/BESS/26/2",
+      "title": "20 MWh standalone BESS at thermal plant",
+      "authority": "State Generation Company",
+      "category": "Solar + BESS",
+      "state": "Haryana",
+      "value": 980000000,
+      "dueDate": "2027-02-15",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 56,
+      "winProb": 0.302815254035237,
+      "daysLeft": 61,
+      "reasons": [
+        {
+          "label": "Partial capability match",
+          "effect": 18
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Too large: ₹98.00 Cr vs average turnover ₹45.83 Cr",
+          "effect": 0
+        },
+        {
+          "label": "61 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 30% at the best price point",
+          "effect": 18
+        }
+      ]
+    },
+    {
+      "id": "CSC/IT/2026/40",
+      "title": "Development of citizen services mobile app",
+      "authority": "e-Governance Society",
+      "category": "IT software",
+      "state": "Delhi",
+      "value": 26000000,
+      "dueDate": "2027-01-11",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 50,
+      "winProb": 0.24803705075944624,
+      "daysLeft": 26,
+      "reasons": [
+        {
+          "label": "Outside current capabilities",
+          "effect": 0
+        },
+        {
+          "label": "Operates in Delhi",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "26 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 25% at the best price point",
+          "effect": 15
+        }
+      ]
+    },
+    {
+      "id": "KSEB-X/SOL/2026/300",
+      "title": "50 MW solar park EPC with evacuation",
+      "authority": "Southern Power Utility",
+      "category": "Solar EPC (utility)",
+      "state": "Kerala",
+      "value": 2350000000,
+      "dueDate": "2027-02-10",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 48,
+      "winProb": 0.05669320771550745,
+      "daysLeft": 56,
+      "reasons": [
+        {
+          "label": "Core capability",
+          "effect": 32
+        },
+        {
+          "label": "No presence in Kerala",
+          "effect": 3
+        },
+        {
+          "label": "Too large: ₹235.00 Cr vs average turnover ₹45.83 Cr",
+          "effect": 0
+        },
+        {
+          "label": "56 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 6% at the best price point",
+          "effect": 3
+        }
+      ]
+    },
+    {
+      "id": "PSEB-X/LED/2026/18",
+      "title": "Smart LED street lighting, 18,000 points with CCMS",
+      "authority": "Punjab Municipal Infra Board",
+      "category": "Street lighting",
+      "state": "Punjab",
+      "value": 154000000,
+      "dueDate": "2027-01-18",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 46,
+      "winProb": 0.177783361714755,
+      "daysLeft": 33,
+      "reasons": [
+        {
+          "label": "Outside current capabilities",
+          "effect": 0
+        },
+        {
+          "label": "Operates in Punjab",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "33 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 18% at the best price point",
+          "effect": 11
+        }
+      ]
+    },
+    {
+      "id": "HVPN-X/SS/26/17",
+      "title": "66 kV substation augmentation, 4 nos",
+      "authority": "State Transmission Utility",
+      "category": "Substations",
+      "state": "Haryana",
+      "value": 268000000,
+      "dueDate": "2027-02-05",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 44,
+      "winProb": 0.1439108252053184,
+      "daysLeft": 51,
+      "reasons": [
+        {
+          "label": "Outside current capabilities",
+          "effect": 0
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Size fits turnover",
+          "effect": 15
+        },
+        {
+          "label": "51 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 14% at the best price point",
+          "effect": 9
+        }
+      ]
+    },
+    {
+      "id": "AIIMS-X/MED/26/77",
+      "title": "Supply of MRI and CT scanners",
+      "authority": "Regional Medical Institute",
+      "category": "Medical equipment",
+      "state": "Delhi",
+      "value": 520000000,
+      "dueDate": "2027-01-09",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 32,
+      "winProb": 0.11593967056252093,
+      "daysLeft": 24,
+      "reasons": [
+        {
+          "label": "Outside current capabilities",
+          "effect": 0
+        },
+        {
+          "label": "Operates in Delhi",
+          "effect": 10
+        },
+        {
+          "label": "Large relative to turnover (eligibility risk)",
+          "effect": 5
+        },
+        {
+          "label": "24 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 12% at the best price point",
+          "effect": 7
+        }
+      ]
+    },
+    {
+      "id": "BSF-X/CIV/26/3",
+      "title": "Construction of border outpost buildings",
+      "authority": "Paramilitary works",
+      "category": "Civil construction",
+      "state": "Rajasthan",
+      "value": 610000000,
+      "dueDate": "2027-01-21",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 27,
+      "winProb": 0.10995052682554136,
+      "daysLeft": 36,
+      "reasons": [
+        {
+          "label": "Outside current capabilities",
+          "effect": 0
+        },
+        {
+          "label": "Operates in Rajasthan",
+          "effect": 10
+        },
+        {
+          "label": "Too large: ₹61.00 Cr vs average turnover ₹45.83 Cr",
+          "effect": 0
+        },
+        {
+          "label": "36 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 11% at the best price point",
+          "effect": 7
+        }
+      ]
+    },
+    {
+      "id": "NHAI-X/HW/2026/550",
+      "title": "Four-laning of 42 km state highway",
+      "authority": "State Highway Authority",
+      "category": "Road construction",
+      "state": "Haryana",
+      "value": 4800000000,
+      "dueDate": "2027-01-30",
+      "portal": "Sample portal export",
+      "priority": "Skip",
+      "fitScore": 23,
+      "winProb": 0.05746735350329779,
+      "daysLeft": 45,
+      "reasons": [
+        {
+          "label": "Outside current capabilities",
+          "effect": 0
+        },
+        {
+          "label": "Operates in Haryana",
+          "effect": 10
+        },
+        {
+          "label": "Too large: ₹480.00 Cr vs average turnover ₹45.83 Cr",
+          "effect": 0
+        },
+        {
+          "label": "45 days to bid",
+          "effect": 10
+        },
+        {
+          "label": "Win chance 6% at the best price point",
+          "effect": 3
+        }
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "checks": [
+        {
+          "criterion": {
+            "id": "c_4_4ktn",
+            "type": "turnover",
+            "text": "Average annual turnover: The bidder shall have an average annual financial turnover during the last three financial years ending 31-03-2026 of at least 30% of the estimated cost.",
+            "pctOfEstimate": 30,
+            "years": 3
+          },
+          "status": "Meets",
+          "required": "Average turnover ≥ ₹5.55 Cr",
+          "evidence": "Average of last 3 FY: ₹45.83 Cr (2023-24: ₹38.40 Cr, 2024-25: ₹46.20 Cr, 2025-26: ₹52.90 Cr)",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_5_5y2o",
+            "type": "experience",
+            "text": "Experience: The bidder should have successfully completed similar works during the last seven years ending the previous day of the last date of submission of bids, as follows: three similar completed works each costing not less than 40% of the estimated cost; or two similar completed works each costing not less than 50% of the estimated cost; or one similar completed work costing not less than 80% of the estimated cost.",
+            "slabs": [
+              {
+                "count": 3,
+                "pct": 40
+              },
+              {
+                "count": 2,
+                "pct": 50
+              },
+              {
+                "count": 1,
+                "pct": 80
+              }
+            ],
+            "years": 7,
+            "similarWork": "supply and erection of telecom towers or ground based masts"
+          },
+          "status": "Meets",
+          "required": "3 × ≥ ₹7.40 Cr or 2 × ≥ ₹9.25 Cr or 1 × ≥ ₹14.80 Cr",
+          "evidence": "Qualifies on 1 work ≥ ₹14.80 Cr: Supply and erection of 85 ground based masts for a telecom operator (₹16.20 Cr, 2024)",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_7_iwfr",
+            "type": "networth",
+            "text": "Net worth: The bidder shall have positive net worth as per the last audited financial year.",
+            "amount": 0
+          },
+          "status": "Meets",
+          "required": "Positive net worth",
+          "evidence": "Net worth ₹14.60 Cr",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_8_tri7",
+            "type": "certification",
+            "text": "The bidder shall possess a valid ISO 9001:2015 certificate.",
+            "keyword": "ISO 9001:2015"
+          },
+          "status": "Meets",
+          "required": "ISO 9001:2015",
+          "evidence": "Held: ISO 9001:2015",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_9_jorx",
+            "type": "local-content",
+            "text": "Only Class-I local suppliers (local content of 50% or more) under the Public Procurement (Make in India) policy are eligible to bid.",
+            "pctOfEstimate": 50
+          },
+          "status": "Meets",
+          "required": "Local content ≥ 50%",
+          "evidence": "Declared local content 62%",
+          "mandatory": true
+        }
+      ],
+      "risks": [
+        {
+          "id": "R1",
+          "severity": "Low",
+          "area": "Price variation",
+          "finding": "Firm price with no price variation clause; commodity swings (steel, copper, cells) fall on the bidder.",
+          "ask": "Request a price variation clause linked to published indices for major materials."
+        }
+      ],
+      "parts": [
+        {
+          "label": "Eligibility",
+          "score": 100,
+          "weight": 30,
+          "note": "All criteria met"
+        },
+        {
+          "label": "Strategic fit",
+          "score": 83,
+          "weight": 20,
+          "note": "80% capability match, home region"
+        },
+        {
+          "label": "Commercial terms",
+          "score": 90,
+          "weight": 15,
+          "note": "firm price"
+        },
+        {
+          "label": "Contract risk",
+          "score": 97,
+          "weight": 15,
+          "note": "0 high, 0 medium, 1 low"
+        },
+        {
+          "label": "Win chance",
+          "score": 42,
+          "weight": 20,
+          "note": "42% at the best price point"
+        }
+      ],
+      "score": 83,
+      "decision": "Bid",
+      "headline": "Eligible on every criterion with workable terms and a 42% predicted win chance.",
+      "reasons": [
+        "Meets every mandatory criterion with a bid score of 83/100.",
+        "Predicted win chance 42% from 72 past bids."
+      ],
+      "queries": [
+        "Request a price variation clause linked to published indices for major materials."
+      ],
+      "checklist": [
+        {
+          "item": "Audited balance sheets and profit and loss statements for FY 2023-24, 2024-25 and 2025-26",
+          "have": true
+        },
+        {
+          "item": "CA certificate of annual turnover and net worth",
+          "have": true
+        },
+        {
+          "item": "Work orders and completion certificates for similar works",
+          "have": true
+        },
+        {
+          "item": "ISO 9001:2015 certificate",
+          "have": true
+        },
+        {
+          "item": "Self-certificate of local content (Class-I local supplier)",
+          "have": true
+        },
+        {
+          "item": "EMD in the form of bank guarantee or online payment, or Udyam certificate for exemption",
+          "have": true
+        },
+        {
+          "item": "GST registration and PAN",
+          "have": true
+        }
+      ],
+      "calendar": [
+        {
+          "label": "Pre-bid meeting",
+          "date": "2026-12-23",
+          "daysLeft": 7
+        },
+        {
+          "label": "Bid submission",
+          "date": "2027-01-08",
+          "daysLeft": 23
+        },
+        {
+          "label": "Bid opening",
+          "date": "2027-01-09",
+          "daysLeft": 24
+        }
+      ],
+      "winProb": 0.41641108820799977,
+      "priceBand": {
+        "low": 172050000,
+        "target": 179450000,
+        "high": 187774999.99999997,
+        "ratio": 0.97
+      },
+      "doc": {
+        "id": "doc_3_ezag",
+        "fileName": "T1_Telecom_Masts_BDNL.pdf",
+        "criteria": [
+          {
+            "id": "c_4_4ktn",
+            "type": "turnover",
+            "text": "Average annual turnover: The bidder shall have an average annual financial turnover during the last three financial years ending 31-03-2026 of at least 30% of the estimated cost.",
+            "pctOfEstimate": 30,
+            "years": 3
+          },
+          {
+            "id": "c_5_5y2o",
+            "type": "experience",
+            "text": "Experience: The bidder should have successfully completed similar works during the last seven years ending the previous day of the last date of submission of bids, as follows: three similar completed works each costing not less than 40% of the estimated cost; or two similar completed works each costing not less than 50% of the estimated cost; or one similar completed work costing not less than 80% of the estimated cost.",
+            "slabs": [
+              {
+                "count": 3,
+                "pct": 40
+              },
+              {
+                "count": 2,
+                "pct": 50
+              },
+              {
+                "count": 1,
+                "pct": 80
+              }
+            ],
+            "years": 7,
+            "similarWork": "supply and erection of telecom towers or ground based masts"
+          },
+          {
+            "id": "c_7_iwfr",
+            "type": "networth",
+            "text": "Net worth: The bidder shall have positive net worth as per the last audited financial year.",
+            "amount": 0
+          },
+          {
+            "id": "c_8_tri7",
+            "type": "certification",
+            "text": "The bidder shall possess a valid ISO 9001:2015 certificate.",
+            "keyword": "ISO 9001:2015"
+          },
+          {
+            "id": "c_9_jorx",
+            "type": "local-content",
+            "text": "Only Class-I local suppliers (local content of 50% or more) under the Public Procurement (Make in India) policy are eligible to bid.",
+            "pctOfEstimate": 50
+          }
+        ],
+        "clauses": [
+          "Performance Bank Guarantee: 5% of the contract value, valid till the end of the warranty period plus 60 days.",
+          "Liquidated damages: 0.5% of the contract value per week of delay, subject to a maximum of 10% of the contract value.",
+          "Payment terms: 70% on supply of material at site, 20% on erection and 10% on commissioning, released within 45 days of receipt of invoice.",
+          "Warranty: 24 months from the date of commissioning.",
+          "Prices shall be firm and no price variation shall be admissible.",
+          "Micro and Small Enterprises registered with Udyam are exempted from payment of EMD and tender fee."
+        ],
+        "documents": [
+          "Audited balance sheets and profit and loss statements for FY 2023-24, 2024-25 and 2025-26",
+          "CA certificate of annual turnover and net worth",
+          "Work orders and completion certificates for similar works",
+          "ISO 9001:2015 certificate",
+          "Self-certificate of local content (Class-I local supplier)",
+          "EMD in the form of bank guarantee or online payment, or Udyam certificate for exemption",
+          "GST registration and PAN"
+        ],
+        "method": "rules",
+        "warnings": [],
+        "authority": "Bharat Digital Networks Ltd (fictional)",
+        "ref": "BDNL/NC/GBM/2026-27/014",
+        "title": "Supply, erection, testing and commissioning of 120 Ground Based Masts (GBM) of 30 m height with foundation in Northern Circle (Haryana, Punjab and Delhi).",
+        "estimatedCost": 185000000,
+        "emd": 3700000,
+        "tenderFee": 10000,
+        "bidDue": "2027-01-08",
+        "preBid": "2026-12-23",
+        "opening": "2027-01-09",
+        "completion": "9 months from date of work order",
+        "bidValidityDays": 120,
+        "pbgPct": 5,
+        "ldPctPerWeek": 0.5,
+        "ldCapPct": 10,
+        "paymentText": "Payment terms: 70% on supply of material at site, 20% on erection and 10% on commissioning, released within 45 days of receipt of invoice.",
+        "paymentDays": 45,
+        "warrantyText": "Warranty: 24 months from the date of commissioning.",
+        "firmPrice": true,
+        "mseExempt": true
+      }
+    },
+    {
+      "checks": [
+        {
+          "criterion": {
+            "id": "c_b_cz5p",
+            "type": "turnover",
+            "text": "Financial: Average annual turnover of the bidder in the last three financial years shall not be less than Rs 21 Crore.",
+            "amount": 210000000,
+            "years": 3
+          },
+          "status": "Meets",
+          "required": "Average turnover ≥ ₹21.00 Cr",
+          "evidence": "Average of last 3 FY: ₹45.83 Cr (2023-24: ₹38.40 Cr, 2024-25: ₹46.20 Cr, 2025-26: ₹52.90 Cr)",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_c_jjyq",
+            "type": "networth",
+            "text": "Net worth of the bidder as on 31-03-2026 shall not be less than Rs 10 Crore.",
+            "amount": 100000000
+          },
+          "status": "Meets",
+          "required": "Net worth ≥ ₹10.00 Cr",
+          "evidence": "Net worth ₹14.60 Cr",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_d_h11k",
+            "type": "experience",
+            "text": "Technical: The bidder shall have executed similar works in the last seven years: three works each of value not less than 40% of the estimated cost, or two works each of value not less than 50% of the estimated cost, or one work of value not less than 80% of the estimated cost.",
+            "slabs": [
+              {
+                "count": 3,
+                "pct": 40
+              },
+              {
+                "count": 2,
+                "pct": 50
+              },
+              {
+                "count": 1,
+                "pct": 80
+              }
+            ],
+            "years": 7,
+            "similarWork": "design, supply, installation and commissioning of solar PV power plant with battery energy storage system of at least 1 MWh"
+          },
+          "status": "Gap",
+          "required": "3 × ≥ ₹16.80 Cr or 2 × ≥ ₹21.00 Cr or 1 × ≥ ₹33.60 Cr",
+          "evidence": "No completed work matches \"design, supply, installation and commissioning of solar PV power plant with battery energy storage system of at least 1 MWh\" since 2019",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_f_mcwp",
+            "type": "certification",
+            "text": "Solar PV modules shall be from the ALMM List-I of MNRE and cells from ALMM List-II.",
+            "keyword": "ALMM List-I, MNRE, ALMM List-II"
+          },
+          "status": "Needs evidence",
+          "required": "ALMM List-I, MNRE, ALMM List-II",
+          "evidence": "Product certificates come from the OEM / module supplier: collect them before bid submission",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_g_x891",
+            "type": "oem",
+            "text": "The bidder shall submit a Manufacturer's Authorization Form (MAF) from the BESS OEM.",
+            "keyword": "bess"
+          },
+          "status": "Gap",
+          "required": "BESS OEM authorisation",
+          "evidence": "No authorisation on file from this OEM type",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_h_8jw4",
+            "type": "other",
+            "text": "The lead member shall meet the financial criteria and either member may meet the technical criteria."
+          },
+          "status": "Needs evidence",
+          "required": "Read and confirm",
+          "evidence": "Informational or non-standard clause",
+          "mandatory": false
+        }
+      ],
+      "risks": [
+        {
+          "id": "R1",
+          "severity": "Low",
+          "area": "Liquidated damages",
+          "finding": "LD accrues fast at 1% per week (cap 10%).",
+          "ask": "Request LD of 0.5% per week."
+        },
+        {
+          "id": "R2",
+          "severity": "Medium",
+          "area": "Performance security",
+          "finding": "Performance security of 10% is above the company limit of 5%; it blocks bank limits for the whole term.",
+          "ask": "Request performance security of 5% of contract value."
+        },
+        {
+          "id": "R3",
+          "severity": "High",
+          "area": "Payment",
+          "finding": "Payment within 90 days, longer than the company limit of 60 days.",
+          "ask": "Request payment within 30 days of invoice."
+        },
+        {
+          "id": "R4",
+          "severity": "Medium",
+          "area": "Payment",
+          "finding": "Part of the payment is deferred across the O&M period, tying up working capital for years.",
+          "ask": "Request that deferred payments be backed by a payment security mechanism, or a higher share paid on commissioning."
+        },
+        {
+          "id": "R5",
+          "severity": "Medium",
+          "area": "Price variation",
+          "finding": "Firm price with no price variation clause; commodity swings (steel, copper, cells) fall on the bidder.",
+          "ask": "Request a price variation clause linked to published indices for major materials."
+        },
+        {
+          "id": "R6",
+          "severity": "High",
+          "area": "Liability",
+          "finding": "Unlimited liability / indemnity.",
+          "ask": "Request that total liability be capped at 100% of the contract value, excluding indirect and consequential losses."
+        },
+        {
+          "id": "R7",
+          "severity": "Medium",
+          "area": "Performance guarantee",
+          "finding": "Guaranteed performance with penalties for shortfall.",
+          "ask": "Ask for the test procedure and measurement tolerance for performance guarantees."
+        },
+        {
+          "id": "R8",
+          "severity": "Low",
+          "area": "Bid validity",
+          "finding": "Bid validity of 180 days locks prices for six months.",
+          "ask": "Request bid validity of 120 days."
+        }
+      ],
+      "parts": [
+        {
+          "label": "Eligibility",
+          "score": 0,
+          "weight": 30,
+          "note": "2 mandatory gaps"
+        },
+        {
+          "label": "Strategic fit",
+          "score": 33,
+          "weight": 20,
+          "note": "39% capability match"
+        },
+        {
+          "label": "Commercial terms",
+          "score": 25,
+          "weight": 15,
+          "note": "PBG 10%, payment 90 days, deferred payments, firm price, large vs turnover"
+        },
+        {
+          "label": "Contract risk",
+          "score": 4,
+          "weight": 15,
+          "note": "2 high, 4 medium, 2 low"
+        },
+        {
+          "label": "Win chance",
+          "score": 36,
+          "weight": 20,
+          "note": "36% at the best price point"
+        }
+      ],
+      "score": 18,
+      "decision": "Consortium / partner",
+      "headline": "Do not bid alone; bid through a consortium with a partner who covers the gaps.",
+      "reasons": [
+        "Fails 2 mandatory criteria: experience, oem.",
+        "The tender allows a consortium, so a partner who meets the missing criteria can make the bid eligible.",
+        "Predicted win chance 36% from 72 past bids."
+      ],
+      "queries": [
+        "Request LD of 0.5% per week.",
+        "Request performance security of 5% of contract value.",
+        "Request payment within 30 days of invoice.",
+        "Request that deferred payments be backed by a payment security mechanism, or a higher share paid on commissioning.",
+        "Request a price variation clause linked to published indices for major materials.",
+        "Request that total liability be capped at 100% of the contract value, excluding indirect and consequential losses.",
+        "Ask for the test procedure and measurement tolerance for performance guarantees.",
+        "Request bid validity of 120 days.",
+        "Clarify whether works of the type \"design\" executed for private clients or as part of larger EPC contracts will be accepted as similar work."
+      ],
+      "checklist": [
+        {
+          "item": "CA certified turnover and net worth statement",
+          "have": true
+        },
+        {
+          "item": "Work orders and commissioning certificates of similar works",
+          "have": false
+        },
+        {
+          "item": "Manufacturer's Authorization Form from the BESS OEM",
+          "have": false
+        },
+        {
+          "item": "ALMM listing proof for modules and cells",
+          "have": null
+        },
+        {
+          "item": "Consortium agreement (if applicable)",
+          "have": null
+        },
+        {
+          "item": "Bid security",
+          "have": true
+        }
+      ],
+      "calendar": [
+        {
+          "label": "Pre-bid meeting",
+          "date": "2027-01-05",
+          "daysLeft": 20
+        },
+        {
+          "label": "Bid submission",
+          "date": "2027-01-20",
+          "daysLeft": 35
+        }
+      ],
+      "winProb": 0.35820990797739033,
+      "priceBand": {
+        "low": 386400000,
+        "target": 401100000,
+        "high": 420000000,
+        "ratio": 0.955
+      },
+      "doc": {
+        "id": "doc_a_wxhl",
+        "fileName": "T2_Solar_BESS_NGECL.docx",
+        "criteria": [
+          {
+            "id": "c_b_cz5p",
+            "type": "turnover",
+            "text": "Financial: Average annual turnover of the bidder in the last three financial years shall not be less than Rs 21 Crore.",
+            "amount": 210000000,
+            "years": 3
+          },
+          {
+            "id": "c_c_jjyq",
+            "type": "networth",
+            "text": "Net worth of the bidder as on 31-03-2026 shall not be less than Rs 10 Crore.",
+            "amount": 100000000
+          },
+          {
+            "id": "c_d_h11k",
+            "type": "experience",
+            "text": "Technical: The bidder shall have executed similar works in the last seven years: three works each of value not less than 40% of the estimated cost, or two works each of value not less than 50% of the estimated cost, or one work of value not less than 80% of the estimated cost.",
+            "slabs": [
+              {
+                "count": 3,
+                "pct": 40
+              },
+              {
+                "count": 2,
+                "pct": 50
+              },
+              {
+                "count": 1,
+                "pct": 80
+              }
+            ],
+            "years": 7,
+            "similarWork": "design, supply, installation and commissioning of solar PV power plant with battery energy storage system of at least 1 MWh"
+          },
+          {
+            "id": "c_f_mcwp",
+            "type": "certification",
+            "text": "Solar PV modules shall be from the ALMM List-I of MNRE and cells from ALMM List-II.",
+            "keyword": "ALMM List-I, MNRE, ALMM List-II"
+          },
+          {
+            "id": "c_g_x891",
+            "type": "oem",
+            "text": "The bidder shall submit a Manufacturer's Authorization Form (MAF) from the BESS OEM.",
+            "keyword": "bess"
+          },
+          {
+            "id": "c_h_8jw4",
+            "type": "other",
+            "text": "The lead member shall meet the financial criteria and either member may meet the technical criteria."
+          }
+        ],
+        "clauses": [
+          "Performance security: 10% of the contract price, valid till the end of the O&M period.",
+          "Liquidated damages: 1% of the contract price per week of delay, up to a maximum of 10%.",
+          "Payment: 80% against supply, 10% on commissioning and 10% after the first year of O&M; payments will be made within 90 days of certified invoices.",
+          "Contract price shall be firm with no price variation, including for lithium-ion cells.",
+          "The contractor shall indemnify the Corporation against all losses without limit.",
+          "Guaranteed BESS round-trip efficiency of 85%; shortfall attracts a penalty of 0.5% of contract price per 1% shortfall."
+        ],
+        "documents": [
+          "CA certified turnover and net worth statement",
+          "Work orders and commissioning certificates of similar works",
+          "Manufacturer's Authorization Form from the BESS OEM",
+          "ALMM listing proof for modules and cells",
+          "Consortium agreement (if applicable)",
+          "Bid security"
+        ],
+        "method": "rules",
+        "warnings": [],
+        "authority": "Northern Green Energy Corporation Ltd (fictional)",
+        "ref": "NGECL/RE/BESS/2026/031",
+        "title": "Design, supply, installation, testing and commissioning of 2 MWp ground-mounted solar PV plant with 4 MWh Battery Energy Storage System (BESS) at three 66 kV substations, including comprehensive operation and maintenance for 5 years.",
+        "estimatedCost": 420000000,
+        "emd": 8400000,
+        "tenderFee": 25000,
+        "bidDue": "2027-01-20",
+        "preBid": "2027-01-05",
+        "completion": "12 months from the date of Letter of Award",
+        "bidValidityDays": 180,
+        "consortiumAllowed": true,
+        "pbgPct": 10,
+        "ldPctPerWeek": 1,
+        "ldCapPct": 10,
+        "paymentText": "Payment: 80% against supply, 10% on commissioning and 10% after the first year of O&M; payments will be made within 90 days of certified invoices.",
+        "paymentDays": 90,
+        "firmPrice": true
+      }
+    },
+    {
+      "checks": [
+        {
+          "criterion": {
+            "id": "c_j_cll4",
+            "type": "turnover",
+            "text": "Average annual turnover of last three financial years should be at least Rs 3.00 Crore.",
+            "amount": 30000000,
+            "years": 3
+          },
+          "status": "Meets",
+          "required": "Average turnover ≥ ₹3.00 Cr",
+          "evidence": "Average of last 3 FY: ₹45.83 Cr (2023-24: ₹38.40 Cr, 2024-25: ₹46.20 Cr, 2025-26: ₹52.90 Cr)",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_k_kt2t",
+            "type": "experience",
+            "text": "The bidder must have completed during the last five years: three similar works each costing not less than 40% of the estimated cost, or two similar works each not less than 50% of the estimated cost, or one similar work not less than 80% of the estimated cost.",
+            "slabs": [
+              {
+                "count": 3,
+                "pct": 40
+              },
+              {
+                "count": 2,
+                "pct": 50
+              },
+              {
+                "count": 1,
+                "pct": 80
+              }
+            ],
+            "years": 5,
+            "similarWork": "supply and installation of EV chargers or power electronics equipment such as UPS or converters"
+          },
+          "status": "Meets",
+          "required": "3 × ≥ ₹3.84 Cr or 2 × ≥ ₹4.80 Cr or 1 × ≥ ₹7.68 Cr",
+          "evidence": "Qualifies on 3 works ≥ ₹3.84 Cr: 200 kVA online UPS systems for data centres (₹5.10 Cr, 2024); Supply and installation of 40 EV chargers (30-60 kW) (₹4.20 Cr, 2025); EV charging hub with 18 DC fast chargers for a fleet operator (₹4.00 Cr, 2026)",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_m_xycm",
+            "type": "certification",
+            "text": "ISO 9001 certification is mandatory.",
+            "keyword": "ISO 9001"
+          },
+          "status": "Meets",
+          "required": "ISO 9001",
+          "evidence": "Held: ISO 9001:2015",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_n_hreg",
+            "type": "oem",
+            "text": "Authorization from the EV charger OEM is mandatory.",
+            "keyword": "ev charger"
+          },
+          "status": "Meets",
+          "required": "EV CHARGER OEM authorisation",
+          "evidence": "On file: EV charger OEM authorisation",
+          "mandatory": true
+        },
+        {
+          "criterion": {
+            "id": "c_o_lxdr",
+            "type": "certification",
+            "text": "Chargers shall comply with BIS and CEA safety regulations; type test certificates to be submitted.",
+            "keyword": "BIS, CEA"
+          },
+          "status": "Needs evidence",
+          "required": "BIS, CEA",
+          "evidence": "Product certificates come from the OEM / module supplier: collect them before bid submission",
+          "mandatory": true
+        }
+      ],
+      "risks": [
+        {
+          "id": "R1",
+          "severity": "High",
+          "area": "Timeline",
+          "finding": "Only 6 days to the bid due date (2026-12-22); bid preparation usually needs 7+.",
+          "ask": "Request a two-week extension of the bid due date."
+        },
+        {
+          "id": "R2",
+          "severity": "High",
+          "area": "Liquidated damages",
+          "finding": "LD of 1% per week with no maximum stated.",
+          "ask": "Request a cap on liquidated damages at 5% (or at most 10%) of the contract value."
+        },
+        {
+          "id": "R3",
+          "severity": "Medium",
+          "area": "Performance security",
+          "finding": "Performance security of 10% is above the company limit of 5%; it blocks bank limits for the whole term.",
+          "ask": "Request performance security of 5% of contract value."
+        },
+        {
+          "id": "R4",
+          "severity": "Medium",
+          "area": "Payment",
+          "finding": "Part of the payment is deferred across the O&M period, tying up working capital for years.",
+          "ask": "Request that deferred payments be backed by a payment security mechanism, or a higher share paid on commissioning."
+        },
+        {
+          "id": "R5",
+          "severity": "High",
+          "area": "Liability",
+          "finding": "Unlimited liability / indemnity.",
+          "ask": "Request that total liability be capped at 100% of the contract value, excluding indirect and consequential losses."
+        },
+        {
+          "id": "R6",
+          "severity": "Medium",
+          "area": "Business model",
+          "finding": "Revenue share payable to the authority on operations.",
+          "ask": "Ask for the expected utilisation data and a minimum-revenue guarantee or lower share for the first two years."
+        },
+        {
+          "id": "R7",
+          "severity": "Medium",
+          "area": "Service levels",
+          "finding": "Uptime commitment with penalties during O&M.",
+          "ask": "Ask for exclusions (grid outage, vandalism, force majeure) in the uptime calculation."
+        },
+        {
+          "id": "R8",
+          "severity": "Low",
+          "area": "Process",
+          "finding": "Authority may reject bids without assigning a reason.",
+          "ask": "No action; standard clause."
+        }
+      ],
+      "parts": [
+        {
+          "label": "Eligibility",
+          "score": 90,
+          "weight": 30,
+          "note": "1 item(s) need evidence"
+        },
+        {
+          "label": "Strategic fit",
+          "score": 67,
+          "weight": 20,
+          "note": "79% capability match"
+        },
+        {
+          "label": "Commercial terms",
+          "score": 60,
+          "weight": 15,
+          "note": "PBG 10%, deferred payments, revenue share"
+        },
+        {
+          "label": "Contract risk",
+          "score": 0,
+          "weight": 15,
+          "note": "3 high, 4 medium, 1 low"
+        },
+        {
+          "label": "Win chance",
+          "score": 25,
+          "weight": 20,
+          "note": "25% at the best price point"
+        }
+      ],
+      "score": 54,
+      "decision": "Bid with conditions",
+      "headline": "Bid only if the pre-bid queries are accepted.",
+      "reasons": [
+        "Eligible, score 54/100, but 3 high-risk clauses must be addressed through pre-bid queries.",
+        "Predicted win chance 25% from 72 past bids."
+      ],
+      "queries": [
+        "Request a two-week extension of the bid due date.",
+        "Request a cap on liquidated damages at 5% (or at most 10%) of the contract value.",
+        "Request performance security of 5% of contract value.",
+        "Request that deferred payments be backed by a payment security mechanism, or a higher share paid on commissioning.",
+        "Request that total liability be capped at 100% of the contract value, excluding indirect and consequential losses.",
+        "Ask for the expected utilisation data and a minimum-revenue guarantee or lower share for the first two years.",
+        "Ask for exclusions (grid outage, vandalism, force majeure) in the uptime calculation."
+      ],
+      "checklist": [
+        {
+          "item": "Turnover certificate from CA for the last three financial years",
+          "have": true
+        },
+        {
+          "item": "Completion certificates of similar works",
+          "have": true
+        },
+        {
+          "item": "ISO 9001 certificate",
+          "have": true
+        },
+        {
+          "item": "OEM authorization letter",
+          "have": true
+        },
+        {
+          "item": "BIS and type test certificates of the chargers",
+          "have": null
+        },
+        {
+          "item": "EMD or MSE exemption certificate",
+          "have": true
+        }
+      ],
+      "calendar": [
+        {
+          "label": "Pre-bid meeting",
+          "date": "2026-12-18",
+          "daysLeft": 2
+        },
+        {
+          "label": "Bid submission",
+          "date": "2026-12-22",
+          "daysLeft": 6
+        },
+        {
+          "label": "Bid opening",
+          "date": "2026-12-23",
+          "daysLeft": 7
+        }
+      ],
+      "winProb": 0.24968978800903655,
+      "priceBand": {
+        "low": 86880000,
+        "target": 90240000,
+        "high": 94080000,
+        "ratio": 0.94
+      },
+      "doc": {
+        "id": "doc_i_ukcb",
+        "fileName": "T3_EV_Chargers_ACUB.txt",
+        "criteria": [
+          {
+            "id": "c_j_cll4",
+            "type": "turnover",
+            "text": "Average annual turnover of last three financial years should be at least Rs 3.00 Crore.",
+            "amount": 30000000,
+            "years": 3
+          },
+          {
+            "id": "c_k_kt2t",
+            "type": "experience",
+            "text": "The bidder must have completed during the last five years: three similar works each costing not less than 40% of the estimated cost, or two similar works each not less than 50% of the estimated cost, or one similar work not less than 80% of the estimated cost.",
+            "slabs": [
+              {
+                "count": 3,
+                "pct": 40
+              },
+              {
+                "count": 2,
+                "pct": 50
+              },
+              {
+                "count": 1,
+                "pct": 80
+              }
+            ],
+            "years": 5,
+            "similarWork": "supply and installation of EV chargers or power electronics equipment such as UPS or converters"
+          },
+          {
+            "id": "c_m_xycm",
+            "type": "certification",
+            "text": "ISO 9001 certification is mandatory.",
+            "keyword": "ISO 9001"
+          },
+          {
+            "id": "c_n_hreg",
+            "type": "oem",
+            "text": "Authorization from the EV charger OEM is mandatory.",
+            "keyword": "ev charger"
+          },
+          {
+            "id": "c_o_lxdr",
+            "type": "certification",
+            "text": "Chargers shall comply with BIS and CEA safety regulations; type test certificates to be submitted.",
+            "keyword": "BIS, CEA"
+          }
+        ],
+        "clauses": [
+          "Performance security: 10% of contract value.",
+          "Liquidated damages: 1% of contract value per week of delay.",
+          "Payment: 60% after commissioning and 40% in equal quarterly instalments during the 5-year O&M period, released within 30 days of invoice.",
+          "The contractor shall pay 12% of the gross charging revenue to the Board as revenue share.",
+          "Uptime of each charger shall be at least 97% per month; penalty of Rs 5,000 per charger per day for lower uptime.",
+          "Liability of the contractor under this contract shall be unlimited.",
+          "The Board reserves the right to reject any or all bids without assigning any reason."
+        ],
+        "documents": [
+          "Turnover certificate from CA for the last three financial years",
+          "Completion certificates of similar works",
+          "ISO 9001 certificate",
+          "OEM authorization letter",
+          "BIS and type test certificates of the chargers",
+          "EMD or MSE exemption certificate"
+        ],
+        "method": "rules",
+        "warnings": [],
+        "authority": "ARAVALI CITY UTILITIES BOARD (fictional)",
+        "ref": "ACUB/EV/2026/88",
+        "title": "Supply, installation, commissioning and 5-year operation of 60 Nos DC fast EV chargers (60 kW, CCS2) at public parking sites in Aravali City.",
+        "estimatedCost": 96000000,
+        "emd": 1920000,
+        "tenderFee": 5000,
+        "bidDue": "2026-12-22",
+        "preBid": "2026-12-18",
+        "opening": "2026-12-23",
+        "completion": "6 months for installation, followed by 5 years of operation and maintenance",
+        "mseExempt": true,
+        "pbgPct": 10,
+        "ldPctPerWeek": 1,
+        "ldCapPct": null,
+        "paymentText": "Payment: 60% after commissioning and 40% in equal quarterly instalments during the 5-year O&M period, released within 30 days of invoice.",
+        "paymentDays": 30
+      }
+    }
+  ]
+}

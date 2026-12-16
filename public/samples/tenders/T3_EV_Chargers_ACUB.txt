@@ -1,0 +1,39 @@
+ARAVALI CITY UTILITIES BOARD (fictional)
+e-Procurement Cell
+
+TENDER NOTICE No. ACUB/EV/2026/88   Date: 09-12-2026
+
+Name of work: Supply, installation, commissioning and 5-year operation of 60 Nos DC fast EV chargers (60 kW, CCS2) at public parking sites in Aravali City.
+
+Estimated cost: Rs 9.60 Crore
+EMD: Rs 19,20,000 (MSEs exempted)
+Tender fee: Rs 5,000
+Pre-bid meeting: 18-12-2026 at 11:00 hrs (online)
+Last date of submission of bids: 22-12-2026 till 17:00 hrs
+Opening of technical bids: 23-12-2026 at 11:00 hrs
+Completion period: 6 months for installation, followed by 5 years of operation and maintenance
+
+ELIGIBILITY CRITERIA
+a) Average annual turnover of last three financial years should be at least Rs 3.00 Crore.
+b) The bidder must have completed during the last five years: three similar works each costing not less than 40% of the estimated cost, or two similar works each not less than 50% of the estimated cost, or one similar work not less than 80% of the estimated cost.
+c) Similar work means supply and installation of EV chargers or power electronics equipment such as UPS or converters.
+d) ISO 9001 certification is mandatory.
+e) Authorization from the EV charger OEM is mandatory.
+f) Chargers shall comply with BIS and CEA safety regulations; type test certificates to be submitted.
+
+COMMERCIAL TERMS
+- Performance security: 10% of contract value.
+- Liquidated damages: 1% of contract value per week of delay.
+- Payment: 60% after commissioning and 40% in equal quarterly instalments during the 5-year O&M period, released within 30 days of invoice.
+- The contractor shall pay 12% of the gross charging revenue to the Board as revenue share.
+- Uptime of each charger shall be at least 97% per month; penalty of Rs 5,000 per charger per day for lower uptime.
+- Liability of the contractor under this contract shall be unlimited.
+- The Board reserves the right to reject any or all bids without assigning any reason.
+
+DOCUMENTS TO BE UPLOADED
+- Turnover certificate from CA for the last three financial years
+- Completion certificates of similar works
+- ISO 9001 certificate
+- OEM authorization letter
+- BIS and type test certificates of the chargers
+- EMD or MSE exemption certificate

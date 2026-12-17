@@ -2,7 +2,7 @@
 
 AI bid/no-bid assistant for Sales and Business Development teams that win work through tenders. BidPilot tells you which open tenders to chase, whether you qualify, what the contract risks are, what price gives the best expected margin, and drafts the pre-bid queries and the memo for management.
 
-**Live demo:** https://claude.ai/artifact/FEwAbneigjZLuPS76yFMWb (opens with sample data loaded)
+**Live demo:** https://bidpilot-black.vercel.app/  (opens with sample data loaded)
 **Demo video:** [docs/demo/bidpilot-demo.mp4](docs/demo/bidpilot-demo.mp4) (walkthrough of every screen)
 
 ![Today: the deadline runway](docs/screenshots/01-today.png)
